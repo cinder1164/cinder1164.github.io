@@ -1,0 +1,1098 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿盟软件下载中心官网入口_企业安全软件下载_安全工具与漏洞库</title>
+<meta name="description" content="绿盟软件下载中心官网入口，汇总绿盟科技各类安全软件与工具，包含漏洞扫描、入侵检测、日志审计、终端防护等产品的版本信息、适用场景与下载说明，供企业运维与安全从业者查阅。">
+<meta name="keywords" content="绿盟科技产品,网络安全工具,漏洞扫描系统,入侵检测设备,安全软件版本">
+<style>
+:root{
+  --brand:#0b6b4f;
+  --brand-2:#0e8a63;
+  --brand-soft:#e8f5f0;
+  --ink:#12211c;
+  --ink-2:#33463f;
+  --muted:#6b7f78;
+  --line:#dbe7e2;
+  --bg:#f6faf8;
+  --panel:#ffffff;
+  --accent:#c9812a;
+  --accent-soft:#fdf3e4;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 2px 10px rgba(16,54,42,.06);
+  --shadow-lg:0 10px 30px rgba(16,54,42,.10);
+  --maxw:1300px;
+  --sticky-h:108px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 .8em}
+ul,ol{margin:0 0 .8em;padding-left:1.2em}
+img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+section[id],div[id]{scroll-margin-top:calc(var(--sticky-h) + 14px)}
+
+/* 吸顶区 */
+.sticky-top{position:sticky;top:0;z-index:60}
+.announce{
+  background:linear-gradient(90deg,#0b6b4f,#12876a 60%,#0e9a76);
+  color:#eafff7;font-size:13px;letter-spacing:.2px;
+}
+.announce .wrap{
+  display:flex;gap:14px;align-items:center;justify-content:space-between;
+  padding:7px 0;flex-wrap:wrap;
+}
+.announce strong{color:#fff}
+.announce a{color:#ffffff;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
+.announce .a-left{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.dot{width:7px;height:7px;border-radius:50%;background:#8ff0c9;display:inline-block;box-shadow:0 0 0 3px rgba(143,240,201,.25)}
+
+header.site{
+  background:rgba(255,255,255,.97);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:0 1px 0 rgba(16,54,42,.04);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;padding:10px 20px;
+  display:flex;align-items:center;gap:20px;
+}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo .mark{width:38px;height:38px;flex-shrink:0}
+.logo .brand-text{font-size:19px;font-weight:800;letter-spacing:.4px;color:var(--ink)}
+.logo .brand-text small{display:block;font-size:10px;font-weight:600;color:var(--muted);letter-spacing:1.6px}
+nav.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav.main-nav a{
+  font-size:14px;color:var(--ink-2);padding:7px 11px;border-radius:8px;white-space:nowrap;
+}
+nav.main-nav a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.header-tools{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.search-box{position:relative}
+.search-box input{
+  width:190px;padding:8px 12px 8px 30px;border:1px solid var(--line);border-radius:20px;
+  font-size:13px;background:#fbfdfc;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff}
+.search-box svg{position:absolute;left:9px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--muted)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:9px 16px;border-radius:9px;font-size:14px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-family:inherit;transition:.15s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#095a43;text-decoration:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand);text-decoration:none}
+.menu-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:9px;padding:8px 10px;cursor:pointer}
+.menu-toggle svg{width:20px;height:20px;display:block;color:var(--ink-2)}
+
+/* 布局容器 */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* 首屏 */
+.hero{
+  background:
+    radial-gradient(900px 340px at 82% -60px,rgba(18,135,106,.16),transparent 70%),
+    linear-gradient(180deg,#f1faf6,#f6faf8 70%);
+  border-bottom:1px solid var(--line);
+  padding:40px 0 44px;
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:40px;align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;
+  color:var(--brand);background:var(--brand-soft);padding:5px 12px;border-radius:20px;letter-spacing:.4px;
+}
+.hero h1{
+  font-size:clamp(30px,4.2vw,46px);letter-spacing:-.5px;margin:16px 0 14px;color:#0a2b21;
+}
+.hero .lead{font-size:16.5px;color:var(--ink-2);max-width:640px;margin-bottom:18px}
+.hero .lead strong{color:var(--brand)}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;padding-top:16px;border-top:1px dashed var(--line)}
+.hero-stats div{font-size:13px;color:var(--muted)}
+.hero-stats b{display:block;font-size:22px;color:var(--ink);line-height:1.2;font-weight:800}
+.hero-visual{position:relative}
+.hero-visual svg{width:100%;height:auto;display:block;filter:drop-shadow(0 14px 30px rgba(11,107,79,.14))}
+.hero-visual .float-card{
+  position:absolute;background:#fff;border:1px solid var(--line);border-radius:11px;
+  padding:8px 12px;font-size:12px;box-shadow:var(--shadow-lg);color:var(--ink-2);font-weight:600;
+}
+.hero-visual .fc1{top:6%;left:-8px}
+.hero-visual .fc2{bottom:10%;right:-6px}
+.hero-visual .fc3{bottom:-6px;left:14%;color:var(--brand)}
+
+/* 三栏门户 */
+.portal{display:grid;grid-template-columns:186px minmax(0,1fr) 268px;gap:26px;padding:34px 0 10px;align-items:start}
+.channel-col{
+  position:sticky;top:calc(var(--sticky-h) + 8px);
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 12px;box-shadow:var(--shadow);
+}
+.channel-col h2{font-size:12px;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase;margin-bottom:10px;padding-left:6px}
+.channel-col ul{list-style:none;margin:0;padding:0}
+.channel-col li a{
+  display:flex;align-items:center;justify-content:space-between;gap:6px;
+  font-size:13.5px;color:var(--ink-2);padding:7px 8px;border-radius:7px;
+}
+.channel-col li a:hover{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+.channel-col li a span{font-size:11px;color:var(--muted);font-weight:600}
+.channel-col .ch-note{margin-top:12px;font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px;line-height:1.6}
+
+.main-col{min-width:0}
+.side-col{position:sticky;top:calc(var(--sticky-h) + 8px);display:flex;flex-direction:column;gap:18px}
+
+/* 板块通用 */
+.block{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px;margin-bottom:22px;box-shadow:var(--shadow)}
+.block-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.block-head h2{font-size:20px;letter-spacing:-.2px}
+.block-head h2 .tag{font-size:11px;vertical-align:middle;margin-left:6px}
+.block-head .sub{font-size:13px;color:var(--muted);margin-top:2px}
+.block-head .more{font-size:13px;font-weight:600}
+.tag{
+  display:inline-block;font-size:11.5px;font-weight:600;padding:2px 8px;border-radius:20px;
+  background:var(--brand-soft);color:var(--brand);letter-spacing:.2px;white-space:nowrap;
+}
+.tag.warm{background:var(--accent-soft);color:#96601c}
+.tag.gray{background:#eef2f0;color:var(--muted)}
+
+/* 概览正文 */
+.overview p{font-size:15px;color:var(--ink-2)}
+.overview .ov-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 22px;margin-top:6px}
+.overview .ov-list div{font-size:13.5px;color:var(--ink-2);padding-left:14px;position:relative}
+.overview .ov-list div::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--brand-2)}
+.overview .ov-list b{color:var(--ink)}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;background:#fff;
+  display:flex;flex-direction:column;transition:.18s;min-width:0;
+}
+.card:hover{box-shadow:var(--shadow-lg);transform:translateY(-2px);border-color:#c6ded5}
+.card .thumb{position:relative;aspect-ratio:4/3;background:#eef4f1;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .thumb .badge{
+  position:absolute;left:9px;top:9px;background:rgba(255,255,255,.94);color:var(--brand);
+  font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;
+}
+.card .body{padding:12px 13px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:14.5px;line-height:1.45}
+.card .desc{font-size:12.5px;color:var(--muted);line-height:1.6;flex:1}
+.card .tags{display:flex;gap:5px;flex-wrap:wrap}
+.card .meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.card .meta b{color:var(--accent);font-weight:700}
+
+/* 动态列表 */
+.feed{list-style:none;margin:0;padding:0}
+.feed li{display:flex;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.feed li:last-child{border-bottom:none;padding-bottom:0}
+.feed .time{font-size:12px;color:var(--muted);white-space:nowrap;min-width:78px;font-variant-numeric:tabular-nums}
+.feed .txt{font-size:13.5px;color:var(--ink-2)}
+.feed .txt b{color:var(--ink)}
+.feed .txt em{font-style:normal;color:var(--brand);font-weight:600}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 14px;background:#fbfdfc;
+  transition:.15s;display:block;
+}
+.cat:hover{border-color:var(--brand-2);background:var(--brand-soft);text-decoration:none}
+.cat b{display:block;font-size:14px;color:var(--ink);margin-bottom:3px}
+.cat span{font-size:12px;color:var(--muted);line-height:1.5;display:block}
+
+/* 深度解析 */
+.deep h3{font-size:16.5px;margin:22px 0 8px;padding-left:11px;border-left:4px solid var(--brand-2);color:#0a2b21}
+.deep h3:first-of-type{margin-top:0}
+.deep p{font-size:14.5px;color:var(--ink-2)}
+.deep ul li{font-size:14px;color:var(--ink-2);margin-bottom:5px}
+.deep .callout{
+  background:linear-gradient(180deg,#f0faf6,#f8fdfb);border:1px solid #cfe9df;border-radius:var(--radius-sm);
+  padding:14px 16px;font-size:13.5px;color:var(--ink-2);margin:14px 0;
+}
+.deep .callout b{color:var(--brand)}
+
+/* 体验指南 步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:st}
+.steps li{
+  counter-increment:st;position:relative;padding:0 0 16px 46px;border-left:2px dashed var(--line);margin-left:16px;
+}
+.steps li:last-child{border-left-color:transparent;padding-bottom:0}
+.steps li::before{
+  content:counter(st);position:absolute;left:-17px;top:-2px;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:14px;font-weight:800;display:grid;place-items:center;
+}
+.steps b{display:block;font-size:14.5px;color:var(--ink);margin-bottom:3px}
+.steps p{font-size:13.5px;color:var(--ink-2);margin:0}
+
+/* 对照面板 */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.compare .pane{border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 16px;background:#fbfdfc}
+.compare .pane h4{font-size:14px;margin-bottom:8px;color:var(--brand);display:flex;align-items:center;gap:7px}
+.compare .pane ul{margin:0;padding-left:1.1em}
+.compare .pane li{font-size:13px;color:var(--ink-2);margin-bottom:4px}
+
+/* FAQ */
+details.faq{border:1px solid var(--line);border-radius:var(--radius-sm);padding:0 14px;margin-bottom:9px;background:#fbfdfc}
+details.faq[open]{background:#fff;border-color:#c6ded5;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:12px 0;font-size:14px;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:10px;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"+";font-size:18px;color:var(--brand);font-weight:700;line-height:1}
+details.faq[open] summary::after{content:"−"}
+details.faq .ans{font-size:13.5px;color:var(--ink-2);padding:0 0 13px;border-top:1px dashed var(--line);padding-top:11px}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{border:1px solid var(--line);border-radius:var(--radius-sm);padding:12px 13px;background:#fbfdfc}
+.cmt .who{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.cmt .av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:11.5px;font-weight:800;color:#fff;background:var(--brand-2);flex-shrink:0}
+.cmt .who b{font-size:12.5px;color:var(--ink)}
+.cmt .who span{font-size:11px;color:var(--muted);margin-left:auto}
+.cmt p{font-size:13px;color:var(--ink-2);margin:0;line-height:1.62}
+
+/* 资讯 */
+.news-list{display:grid;gap:14px}
+.news-item{display:grid;grid-template-columns:150px minmax(0,1fr);gap:14px;border-bottom:1px dashed var(--line);padding-bottom:14px}
+.news-item:last-child{border-bottom:none;padding-bottom:0}
+.news-item img{width:100%;height:96px;object-fit:cover;border-radius:8px}
+.news-item h4{font-size:14.5px;margin-bottom:4px}
+.news-item .dt{font-size:11.5px;color:var(--muted);margin-bottom:5px;font-variant-numeric:tabular-nums}
+.news-item p{font-size:12.8px;color:var(--ink-2);margin:0;line-height:1.62}
+
+/* 相关推荐 标签索引 */
+.tag-index{display:flex;flex-wrap:wrap;gap:9px}
+.tag-index a{
+  font-size:13px;padding:7px 13px;border-radius:20px;border:1px solid var(--line);background:#fbfdfc;color:var(--ink-2);
+}
+.tag-index a:hover{border-color:var(--brand-2);background:var(--brand-soft);color:var(--brand);text-decoration:none}
+
+/* 榜单 */
+.rank{list-style:none;margin:0;padding:0;counter-reset:rk}
+.rank li{display:flex;gap:12px;align-items:baseline;padding:10px 0;border-bottom:1px dashed var(--line)}
+.rank li:last-child{border-bottom:none;padding-bottom:0}
+.rank li::before{
+  counter-increment:rk;content:counter(rk);font-size:13px;font-weight:800;color:var(--muted);
+  width:22px;flex-shrink:0;text-align:center;
+}
+.rank li:nth-child(-n+3)::before{color:var(--accent)}
+.rank .rk-main{flex:1;min-width:0}
+.rank .rk-main b{font-size:13.5px;color:var(--ink)}
+.rank .rk-main span{display:block;font-size:12px;color:var(--muted);line-height:1.5}
+.rank .rk-val{font-size:12px;color:var(--brand);font-weight:700;white-space:nowrap}
+
+/* 侧栏卡片 */
+.side-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow)}
+.side-card h3{font-size:14px;margin-bottom:11px;display:flex;align-items:center;gap:7px}
+.side-card h3::before{content:"";width:3px;height:14px;border-radius:2px;background:var(--brand-2);display:inline-block}
+.side-card .mini{list-style:none;margin:0;padding:0}
+.side-card .mini li{padding:8px 0;border-bottom:1px dashed var(--line);font-size:13px;line-height:1.55}
+.side-card .mini li:last-child{border-bottom:none}
+.side-card .mini li a{font-weight:600;color:var(--ink-2)}
+.side-card .mini li small{display:block;color:var(--muted);font-size:11.5px;margin-top:1px}
+.side-card .kv{display:flex;justify-content:space-between;font-size:12.5px;padding:6px 0;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.side-card .kv:last-child{border-bottom:none}
+.side-card .kv b{color:var(--brand);font-variant-numeric:tabular-nums}
+.side-card .hint{font-size:11.8px;color:var(--muted);margin-top:9px;line-height:1.6}
+
+/* 页尾 */
+footer.site{background:#0a2b21;color:#bcd9cf;margin-top:36px;padding:38px 0 20px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:28px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer.site h4{font-size:13px;color:#fff;margin-bottom:10px;letter-spacing:.4px}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:6px}
+footer.site a{color:#bcd9cf;font-size:13px}
+footer.site a:hover{color:#fff}
+footer.site .f-brand{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+footer.site .f-brand .mark{width:32px;height:32px}
+footer.site .f-brand b{color:#fff;font-size:16px}
+footer.site .f-desc{font-size:12.8px;line-height:1.7;color:#9fc0b5;max-width:320px}
+.footer-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12px;color:#8aab9f;padding-top:16px}
+.footer-bottom p{margin:0}
+
+/* 无结果提示 */
+.no-result{display:none;padding:14px;background:var(--accent-soft);border:1px solid #f0dcbb;border-radius:9px;font-size:13.5px;color:#8a5a15;margin-top:12px}
+.no-result.show{display:block}
+
+/* 响应式 */
+@media (max-width:1100px){
+  .portal{grid-template-columns:minmax(0,1fr) 250px}
+  .channel-col{display:none}
+  .hero-grid{grid-template-columns:1fr;gap:26px}
+  .hero-visual{max-width:520px}
+}
+@media (max-width:1024px){
+  nav.main-nav{display:none}
+  .menu-toggle{display:inline-flex}
+  nav.main-nav.open{
+    display:flex;position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;
+    padding:10px 20px 16px;border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+  }
+  header.site{position:relative}
+  .header-inner{position:relative}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .portal{grid-template-columns:1fr}
+  .side-col{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  :root{--sticky-h:96px}
+  .header-inner{padding:9px 14px;gap:10px}
+  .wrap{padding:0 14px}
+  .search-box input{width:130px}
+  .hero{padding:26px 0 30px}
+  .block{padding:18px 15px}
+  .card-grid,.cat-grid,.comments,.compare,.overview .ov-list{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{height:150px}
+  .footer-grid{grid-template-columns:1fr}
+  .announce .wrap{font-size:12px}
+  .announce a{font-size:12px}
+  .hero-visual .float-card{font-size:11px;padding:6px 9px}
+  .feed li{flex-direction:column;gap:2px}
+  .feed .time{min-width:0}
+}
+@media (max-width:420px){
+  .search-box{display:none}
+  .brand-text small{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="announce" role="region" aria-label="更新公告">
+    <div class="wrap">
+      <div class="a-left">
+        <span class="dot" aria-hidden="true"></span>
+        <strong>本周更新</strong>
+        <span>11 月 20 日—11 月 25 日新增 14 个产品版本记录、3 份配置手册</span>
+      </div>
+      <a href="/#latest">查看更新明细 →</a>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="header-inner">
+      <div class="logo">
+        <svg class="mark" viewBox="0 0 40 40" role="img" aria-label="绿盟软件下载中心标志">
+          <defs>
+            <linearGradient id="lg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0e9a76"/>
+              <stop offset="1" stop-color="#0b6b4f"/>
+            </linearGradient>
+          </defs>
+          <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="url(#lg)"/>
+          <path d="M20 7.5l9.5 5.4v9.4c0 5.4-4 9.2-9.5 11.2-5.5-2-9.5-5.8-9.5-11.2v-9.4L20 7.5z" fill="none" stroke="#d8fff0" stroke-width="1.7" stroke-linejoin="round"/>
+          <path d="M15.6 19.6l3.4 3.5 6.2-7" fill="none" stroke="#d8fff0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand-text">绿盟软件下载中心官网入口<small>SECURITY SOFTWARE HUB</small></div>
+      </div>
+
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="/#overview">概览</a>
+        <a href="/#featured">产品精选</a>
+        <a href="/#latest">更新动态</a>
+        <a href="/#category">分类</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">选型指南</a>
+        <a href="/#faq">常见问题</a>
+        <a href="/#comments">用户评价</a>
+        <a href="/#news">资讯</a>
+        <a href="/#rank">榜单</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="siteSearch" placeholder="搜索产品 / 版本 / 工具" aria-label="站内搜索产品、版本或工具">
+        </div>
+        <a class="btn btn-primary" href="/#featured">产品目录</a>
+        <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="pageTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">企业级安全软件 · 版本与工具索引</span>
+        <h1 id="pageTitle">绿盟软件下载中心官网入口</h1>
+        <p class="lead">
+          这里整理绿盟科技面向企业用户的<strong>安全产品与配套工具</strong>：漏洞扫描、入侵检测、日志审计、终端防护、Web 应用防火墙、安全态势平台等。每个条目给出适用规模、部署形态、版本号与配套文档，方便运维与安全团队在选型或升级前先做一轮筛选。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="/#featured">浏览产品精选</a>
+          <a class="btn btn-ghost" href="/#category">按分类查找</a>
+          <a class="btn btn-ghost" href="/#guide">选型判断路径</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>86</b>在架产品条目</div>
+          <div><b>14</b>本周新增版本</div>
+          <div><b>9</b>大产品分类</div>
+          <div><b>2026-11-25</b>资料核对日期</div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 420 340" role="presentation">
+          <defs>
+            <linearGradient id="hv1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf7f2"/>
+            </linearGradient>
+            <linearGradient id="hv2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0e9a76"/><stop offset="1" stop-color="#0b6b4f"/>
+            </linearGradient>
+          </defs>
+          <rect x="18" y="20" width="384" height="300" rx="18" fill="url(#hv1)" stroke="#cfe6dd"/>
+          <rect x="18" y="20" width="384" height="42" rx="18" fill="#0b6b4f"/>
+          <rect x="18" y="48" width="384" height="14" fill="#0b6b4f"/>
+          <circle cx="42" cy="41" r="4.5" fill="#7fe3bd"/><circle cx="58" cy="41" r="4.5" fill="#4ecfa3"/><circle cx="74" cy="41" r="4.5" fill="#2bbd8d"/>
+          <text x="96" y="46" font-size="13" fill="#d8fff0" font-family="system-ui,sans-serif" font-weight="600">产品版本库 / download index</text>
+          <g>
+            <rect x="36" y="80" width="348" height="46" rx="9" fill="#ffffff" stroke="#dbe7e2"/>
+            <rect x="48" y="93" width="24" height="20" rx="4" fill="url(#hv2)"/>
+            <rect x="84" y="92" width="130" height="9" rx="4" fill="#c9dcd5"/>
+            <rect x="84" y="107" width="86" height="7" rx="3.5" fill="#e2ede9"/>
+            <rect x="300" y="94" width="66" height="18" rx="9" fill="#e8f5f0"/>
+            <text x="316" y="107" font-size="10" fill="#0b6b4f" font-family="system-ui,sans-serif" font-weight="700">V6.0</text>
+          </g>
+          <g>
+            <rect x="36" y="136" width="348" height="46" rx="9" fill="#ffffff" stroke="#dbe7e2"/>
+            <rect x="48" y="149" width="24" height="20" rx="4" fill="#12876a"/>
+            <rect x="84" y="148" width="156" height="9" rx="4" fill="#c9dcd5"/>
+            <rect x="84" y="163" width="104" height="7" rx="3.5" fill="#e2ede9"/>
+            <rect x="300" y="150" width="66" height="18" rx="9" fill="#e8f5f0"/>
+            <text x="316" y="163" font-size="10" fill="#0b6b4f" font-family="system-ui,sans-serif" font-weight="700">V5.6</text>
+          </g>
+          <g>
+            <rect x="36" y="192" width="348" height="46" rx="9" fill="#ffffff" stroke="#dbe7e2"/>
+            <rect x="48" y="205" width="24" height="20" rx="4" fill="#0e9a76"/>
+            <rect x="84" y="204" width="112" height="9" rx="4" fill="#c9dcd5"/>
+            <rect x="84" y="219" width="140" height="7" rx="3.5" fill="#e2ede9"/>
+            <rect x="300" y="206" width="66" height="18" rx="9" fill="#fdf3e4"/>
+            <text x="310" y="219" font-size="10" fill="#96601c" font-family="system-ui,sans-serif" font-weight="700">NEW</text>
+          </g>
+          <g>
+            <rect x="36" y="248" width="164" height="52" rx="10" fill="#f2faf7" stroke="#cfe6dd"/>
+            <text x="52" y="270" font-size="11" fill="#6b7f78" font-family="system-ui,sans-serif">累计下载记录</text>
+            <text x="52" y="290" font-size="19" fill="#0b6b4f" font-family="system-ui,sans-serif" font-weight="800">128,460</text>
+            <rect x="216" y="248" width="168" height="52" rx="10" fill="#0b6b4f"/>
+            <text x="232" y="270" font-size="11" fill="#a9e8d2" font-family="system-ui,sans-serif">本日更新条目</text>
+            <text x="232" y="290" font-size="19" fill="#ffffff" font-family="system-ui,sans-serif" font-weight="800">6 项</text>
+          </g>
+        </svg>
+        <div class="float-card fc1">漏洞扫描 RSAS 6.0 发布</div>
+        <div class="float-card fc2">日志审计 V5.6 SP2 补丁</div>
+        <div class="float-card fc3">配置手册已同步</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 三栏门户 -->
+  <div class="wrap portal">
+    <!-- 左频道 -->
+    <aside class="channel-col" aria-label="频道索引">
+      <h2>产品频道</h2>
+      <ul>
+        <li><a href="/#category">漏洞扫描<span>12</span></a></li>
+        <li><a href="/#category">入侵检测<span>9</span></a></li>
+        <li><a href="/#category">日志审计<span>8</span></a></li>
+        <li><a href="/#category">终端防护<span>11</span></a></li>
+        <li><a href="/#category">Web 防护<span>7</span></a></li>
+        <li><a href="/#category">态势感知<span>6</span></a></li>
+        <li><a href="/#category">数据安全<span>10</span></a></li>
+        <li><a href="/#category">安全服务<span>13</span></a></li>
+        <li><a href="/#category">云安全<span>10</span></a></li>
+      </ul>
+      <div class="ch-note">版本号与文档更新以产品线实际发布节奏为准，条目页标注核对日期。</div>
+    </aside>
+
+    <!-- 主内容 -->
+    <div class="main-col">
+
+      <!-- 1 主题领域概览 -->
+      <section class="block overview" id="overview" aria-labelledby="ovTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="ovTitle">安全软件产品线概览</h2>
+            <div class="sub">按防护环节拆解，看清每类产品的定位差异</div>
+          </div>
+          <span class="tag">更新于 2026-11-25</span>
+        </div>
+        <p>
+          企业安全软件通常不是单一工具，而是围绕「发现—检测—响应—审计」四个环节组成的组合。绿盟软件下载中心官网入口所索引的内容，覆盖了这条链路上的主要产品族：资产与漏洞发现侧的远程安全评估系统、基线核查工具；检测侧的入侵检测与防御系统、Web 应用防火墙；响应与运营侧的安全态势感知平台、安全编排与自动化响应；审计与合规侧的日志审计系统、数据库审计；以及终端侧的终端检测响应与主机加固工具。不同规模的组织对同一类产品的需求差别很大，百人规模的研发团队更需要轻量部署的主机防护，而多地数据中心的企业则更关注集中管理与日志汇聚能力。
+        </p>
+        <p>
+          2026 年下半年值得关注的方向有三个：一是漏洞扫描产品普遍加强了容器镜像与云原生资产的发现能力；二是日志审计类产品开始把重点从「存得下」转向「查得快」，检索性能成为选型时的硬指标；三是终端防护与网络侧设备的联动场景变多，单点采购逐渐被组合方案替代。下载前建议先确认三件事：目标系统的操作系统版本、部署形态（物理机、虚拟机还是云主机）、以及是否需要与现有管理平台对接。这三项直接决定你该拿哪个安装包和哪份部署手册。
+        </p>
+        <div class="ov-list">
+          <div><b>发现类</b>：远程安全评估系统、基线配置核查、资产测绘</div>
+          <div><b>检测类</b>：入侵检测与防御、Web 应用防火墙、威胁情报</div>
+          <div><b>审计类</b>：日志审计、数据库审计、运维操作审计</div>
+          <div><b>终端类</b>：终端检测响应、主机加固、移动终端管理</div>
+          <div><b>平台类</b>：安全态势感知、安全运营中心、编排自动化</div>
+          <div><b>服务类</b>：渗透测试辅助工具、应急响应工具箱</div>
+        </div>
+      </section>
+
+      <!-- 2 精选内容推荐 -->
+      <section class="block" id="featured" aria-labelledby="ftTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="ftTitle">精选产品条目</h2>
+            <div class="sub">按使用频次与近期更新热度排序，共 9 条</div>
+          </div>
+          <a class="more" href="/#category">全部条目 →</a>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-rsas60/400/300" width="400" height="300" loading="lazy" alt="远程安全评估系统 RSAS 产品界面缩略图"><span class="badge">漏洞扫描</span></div>
+            <div class="body">
+              <h3>远程安全评估系统 RSAS V6.0</h3>
+              <div class="desc">面向中小型网络的漏洞发现主力，支持主机、Web、数据库三类扫描策略，新增容器镜像检测模板。适合首次建立漏洞管理流程的团队。</div>
+              <div class="tags"><span class="tag">漏洞扫描</span><span class="tag gray">单机部署</span><span class="tag gray">含免费升级</span></div>
+              <div class="meta"><span>综合评分 <b>4.7</b></span><span>11-25 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-ids52/400/300" width="400" height="300" loading="lazy" alt="入侵检测与防御系统 NIPS 设备外观示意图"><span class="badge">入侵检测</span></div>
+            <div class="body">
+              <h3>入侵检测与防御系统 NIPS V5.2</h3>
+              <div class="desc">串联部署的流量检测设备，规则库按周更新，支持自定义签名。亮点是虚拟补丁功能，在业务系统来不及打补丁时提供临时拦截。</div>
+              <div class="tags"><span class="tag">流量检测</span><span class="tag gray">旁路/串联</span><span class="tag gray">规则周更</span></div>
+              <div class="meta"><span>综合评分 <b>4.6</b></span><span>11-22 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-log56/400/300" width="400" height="300" loading="lazy" alt="日志审计系统日志检索界面缩略图"><span class="badge">日志审计</span></div>
+            <div class="body">
+              <h3>日志审计系统 LAS V5.6 SP2</h3>
+              <div class="desc">本次补丁重点优化了亿级日志下的检索响应，新增对国产数据库审计日志的解析模板。适合已有等保合规需求、日志量增长较快的单位。</div>
+              <div class="tags"><span class="tag">合规审计</span><span class="tag warm">性能优化</span><span class="tag gray">支持集群</span></div>
+              <div class="meta"><span>综合评分 <b>4.5</b></span><span>11-25 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-edr33/400/300" width="400" height="300" loading="lazy" alt="终端检测响应系统控制台界面截图"><span class="badge">终端防护</span></div>
+            <div class="body">
+              <h3>终端检测响应系统 EDR V3.8</h3>
+              <div class="desc">覆盖 Windows、Linux 与国产操作系统的终端客户端，支持进程行为链回溯。控制台可按部门下发策略，适合分支机构较多的组织统一管理。</div>
+              <div class="tags"><span class="tag">终端安全</span><span class="tag gray">多系统支持</span><span class="tag gray">行为回溯</span></div>
+              <div class="meta"><span>综合评分 <b>4.4</b></span><span>11-19 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-waf71/400/300" width="400" height="300" loading="lazy" alt="Web 应用防火墙策略配置页面"><span class="badge">Web 防护</span></div>
+            <div class="body">
+              <h3>Web 应用防火墙 WAF V7.1</h3>
+              <div class="desc">支持反向代理与透明桥两种接入方式，规则库覆盖 OWASP Top 10 常见攻击。新版本增加了 API 接口资产自动发现，适合接口数量多的业务系统。</div>
+              <div class="tags"><span class="tag">应用防护</span><span class="tag gray">API 发现</span><span class="tag gray">双接入</span></div>
+              <div class="meta"><span>综合评分 <b>4.6</b></span><span>11-21 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-soc24/400/300" width="400" height="300" loading="lazy" alt="安全态势感知平台大屏可视化示意图"><span class="badge">态势感知</span></div>
+            <div class="body">
+              <h3>安全态势感知平台 ISOP V2.4</h3>
+              <div class="desc">把分散的设备告警汇总为可阅读的安全事件，提供资产风险评分与处置工单。适合已部署多类安全设备、需要一个统一视图的运营团队。</div>
+              <div class="tags"><span class="tag">安全运营</span><span class="tag gray">告警聚合</span><span class="tag gray">工单联动</span></div>
+              <div class="meta"><span>综合评分 <b>4.3</b></span><span>11-18 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-dbaudit19/400/300" width="400" height="300" loading="lazy" alt="数据库审计系统审计报表页面"><span class="badge">数据安全</span></div>
+            <div class="body">
+              <h3>数据库审计系统 DAS V4.9</h3>
+              <div class="desc">旁路镜像方式采集数据库访问流量，支持 Oracle、MySQL、达梦等主流库的语句级审计。报表模板内置等保合规项，减少手工整理时间。</div>
+              <div class="tags"><span class="tag">数据库审计</span><span class="tag gray">旁路部署</span><span class="tag gray">合规报表</span></div>
+              <div class="meta"><span>综合评分 <b>4.5</b></span><span>11-15 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-baseline08/400/300" width="400" height="300" loading="lazy" alt="基线配置核查工具检查项列表"><span class="badge">安全服务</span></div>
+            <div class="body">
+              <h3>基线配置核查工具 BCS V2.2</h3>
+              <div class="desc">轻量级检查工具，内置操作系统、中间件、数据库的加固基线模板，可导出整改清单。适合上线前的安全自查和年度合规检查准备。</div>
+              <div class="tags"><span class="tag">基线核查</span><span class="tag warm">免安装</span><span class="tag gray">模板可编辑</span></div>
+              <div class="meta"><span>综合评分 <b>4.6</b></span><span>11-24 更新</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="thumb"><img src="https://picsum.photos/seed/lvmeng-cloud15/400/300" width="400" height="300" loading="lazy" alt="云安全资源池管理界面示意图"><span class="badge">云安全</span></div>
+            <div class="body">
+              <h3>云安全资源池 CSR V3.1</h3>
+              <div class="desc">把 WAF、入侵检测、日志审计等能力以虚拟化形式交付，按需开通。适合已有私有云平台、希望安全能力随业务弹性扩展的团队。</div>
+              <div class="tags"><span class="tag">云原生</span><span class="tag gray">按需开通</span><span class="tag gray">能力订阅</span></div>
+              <div class="meta"><span>综合评分 <b>4.2</b></span><span>11-12 更新</span></div>
+            </div>
+          </article>
+        </div>
+        <div class="no-result" id="searchNoResult">没有匹配到相关产品条目，请尝试输入「漏洞扫描」「日志审计」「终端」等关键词，或清空搜索框查看全部内容。</div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="latest" aria-labelledby="lsTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="lsTitle">最新版本与文档更新</h2>
+            <div class="sub">近期上线的安装包、补丁与配套手册</div>
+          </div>
+          <span class="tag warm">共 10 条</span>
+        </div>
+        <ul class="feed">
+          <li><span class="time">今天 09:30</span><span class="txt"><b>远程安全评估系统 RSAS V6.0</b> 发布正式版安装包，新增容器镜像扫描模板，<em>部署手册同步更新</em>。</span></li>
+          <li><span class="time">今天 08:10</span><span class="txt"><b>日志审计系统 LAS V5.6 SP2</b> 补丁上线，修复日志检索在超大索引下的超时问题。</span></li>
+          <li><span class="time">昨天 21:10</span><span class="txt"><b>Web 应用防火墙 WAF V7.1</b> 规则库更新至 11 月第 4 周，新增 37 条 API 攻击特征。</span></li>
+          <li><span class="time">昨天 16:40</span><span class="txt"><b>基线配置核查工具 BCS V2.2</b> 增加国产操作系统基线模板，可导出 Excel 整改清单。</span></li>
+          <li><span class="time">11-24 14:20</span><span class="txt"><b>入侵检测与防御系统 NIPS V5.2</b> 虚拟补丁库更新，覆盖本月公开的高危漏洞。</span></li>
+          <li><span class="time">11-23 11:05</span><span class="txt"><b>终端检测响应系统 EDR V3.8</b> 客户端支持新增两款国产桌面系统版本。</span></li>
+          <li><span class="time">11-22 17:30</span><span class="txt"><b>数据库审计系统 DAS V4.9</b> 新增达梦数据库语句解析模板，审计报表字段同步调整。</span></li>
+          <li><span class="time">11-20 10:00</span><span class="txt"><b>安全态势感知平台 ISOP V2.4</b> 发布资产风险评分模型说明文档，含评分口径解释。</span></li>
+          <li><span class="time">11-18 15:45</span><span class="txt"><b>云安全资源池 CSR V3.1</b> 上线按小时计费的能力订阅模式说明页。</span></li>
+          <li><span class="time">11-15 09:20</span><span class="txt"><b>运维操作审计系统</b> 发布与堡垒机对接的配置指引，附常见报错处理。</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="category" aria-labelledby="ctTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="ctTitle">按防护环节分类</h2>
+            <div class="sub">九个分类覆盖企业安全建设的主要环节</div>
+          </div>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="/#featured"><b>漏洞扫描</b><span>资产发现、漏洞评估、基线核查，共 12 个条目</span></a>
+          <a class="cat" href="/#featured"><b>入侵检测</b><span>流量检测、虚拟补丁、威胁情报联动，共 9 个条目</span></a>
+          <a class="cat" href="/#featured"><b>日志审计</b><span>日志汇聚、检索分析、合规报表，共 8 个条目</span></a>
+          <a class="cat" href="/#featured"><b>终端防护</b><span>终端检测响应、主机加固、外设管控，共 11 个条目</span></a>
+          <a class="cat" href="/#featured"><b>Web 防护</b><span>应用防火墙、API 防护、网页防篡改，共 7 个条目</span></a>
+          <a class="cat" href="/#featured"><b>态势感知</b><span>告警聚合、风险评分、处置工单，共 6 个条目</span></a>
+          <a class="cat" href="/#featured"><b>数据安全</b><span>数据库审计、数据脱敏、分类分级，共 10 个条目</span></a>
+          <a class="cat" href="/#featured"><b>安全服务</b><span>渗透测试辅助、应急响应工具、加固脚本，共 13 个条目</span></a>
+          <a class="cat" href="/#featured"><b>云安全</b><span>云安全资源池、容器防护、镜像扫描，共 10 个条目</span></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block deep" id="deep" aria-labelledby="dpTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="dpTitle">同类安全产品怎么区分：从漏洞扫描到日志审计</h2>
+            <div class="sub">选型时最容易混淆的几组产品，以及它们的判断维度</div>
+          </div>
+        </div>
+
+        <h3>漏洞扫描与基线核查不是一回事</h3>
+        <p>
+          很多人把这两类工具放在一起比较，实际解决的问题不同。漏洞扫描回答的是「系统里有没有已知的安全缺陷」，判断依据是漏洞库与指纹识别；基线核查回答的是「配置是否符合安全要求」，判断依据是配置模板。前者随漏洞披露节奏更新，后者随合规标准调整。一个典型场景是：新服务器上线前用基线核查工具检查一遍账号策略、端口开放、日志配置，上线运行一段时间后用漏洞扫描定期体检。两者都需要，但采购顺序通常是先扫描后基线，因为扫描结果更容易被管理层理解和量化。
+        </p>
+
+        <h3>入侵检测、WAF 与终端防护的边界</h3>
+        <p>
+          三者都做「检测」，但观察点完全不同。入侵检测系统看网络流量，擅长发现扫描、爆破、异常协议这类行为；Web 应用防火墙看 HTTP 请求，擅长 SQL 注入、跨站脚本、恶意爬虫这类应用层攻击；终端防护看主机进程与文件操作，擅长发现木马落地、提权、横向移动。真实攻击往往是组合的：先扫描找入口，再通过 Web 漏洞投递，最后在终端落地执行。因此只部署其中一类，检测链条就是断的。判断自己该优先上哪一类，可以看现有资产暴露面：对外业务系统多，先上 WAF；内网横向流量大，先上入侵检测；员工终端多且管理分散，先上终端防护。
+        </p>
+
+        <h3>日志审计的选型看三个硬指标</h3>
+        <ul>
+          <li><b>日志接入能力</b>：支持多少种日志格式、能否自定义解析规则、单日接入峰值是多少。这两项决定系统能不能「吃下」你的全部设备。</li>
+          <li><b>检索响应速度</b>：在亿级日志量下，一个带时间范围与关键字的查询能否在数秒内返回。这直接影响事件排查效率，也是同类产品拉开差距的地方。</li>
+          <li><b>留存与合规</b>：是否支持按等保要求留存六个月以上、是否提供可直接导出的合规报表模板。审计类产品的价值很大一部分体现在这里。</li>
+        </ul>
+        <div class="callout">
+          <b>一个实用判断：</b>如果你的日志源少于 50 个、日增量在 20GB 以内，单机版日志审计系统足够；超过这个规模，优先考虑支持集群部署的版本，否则后期扩容会非常被动。
+        </div>
+
+        <h3>态势感知平台不是「买了就有效果」</h3>
+        <p>
+          态势感知类产品的效果高度依赖前置数据。它本身不产生告警，而是把已有设备的告警做归一化、关联和评分。如果网络侧只有一台防火墙、终端没有统一管理，平台呈现出来的视图会非常稀疏，投入产出比不高。比较合理的上线顺序是：先补齐检测类设备，再考虑平台。平台选型时重点看两件事，一是支持对接的设备与数据源清单，二是事件处置流程能否落到具体的人和工单。后者常被忽略，但决定了平台会不会变成一块只有大屏的展示系统。
+        </p>
+
+        <h3>版本号背后的信息</h3>
+        <p>
+          安全软件的版本号不是随便跳的。大版本升级通常意味着架构调整或新增产品能力，例如从单机走向集群、从规则匹配走向行为分析；小版本与 SP 补丁更多是修复与性能优化。看到「SP2」这类后缀，应当优先查阅对应的补丁说明，确认修复内容是否涉及你正在使用的功能模块。另外，规则库与漏洞库的更新频率与软件版本是两条线，前者按周甚至按天更新，后者按月或按季度。部署后忘记更新规则库，是实际运维中最常见的问题之一。
+        </p>
+      </section>
+
+      <!-- 6 体验指南 -->
+      <section class="block" id="guide" aria-labelledby="gdTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="gdTitle">第一次选型，按这个顺序看</h2>
+            <div class="sub">从自身环境出发，判断该先拿哪个安装包</div>
+          </div>
+        </div>
+        <ol class="steps">
+          <li>
+            <b>先确认资产规模与部署形态</b>
+            <p>统计需要覆盖的服务器数量、终端数量、是否有多个机房。单机房百台以内，单机版产品基本够用；跨机房或超过五百台，直接看支持集中管理的版本，避免后期迁移。</p>
+          </li>
+          <li>
+            <b>再看操作系统与平台兼容性</b>
+            <p>国产化替代推进较快的单位，重点核对产品是否支持当前使用的操作系统与数据库版本。兼容性清单通常在部署手册的第二章，下载前先看这一节能省很多时间。</p>
+          </li>
+          <li>
+            <b>判断是补短板还是做加固</b>
+            <p>如果目前完全没有检测能力，优先选能快速上线、开箱即用的产品；如果已有基础设备，重点看能否与现有平台对接、是否支持标准协议输出日志。</p>
+          </li>
+          <li>
+            <b>对比同类产品的关键参数</b>
+            <p>扫描类看漏洞库规模与扫描速度，检测类看规则更新频率与误报控制，审计类看检索性能与留存能力。不要只看功能列表，参数背后的实际表现更重要。</p>
+          </li>
+          <li>
+            <b>最后确认文档与升级路径</b>
+            <p>安装包之外，配套的部署手册、升级说明、常见问题文档是否齐全。安全产品的使用周期长，后续升级是否平滑，往往比首次部署体验更影响长期使用。</p>
+          </li>
+        </ol>
+        <div class="compare">
+          <div class="pane">
+            <h4>单机版更适合</h4>
+            <ul>
+              <li>单一机房、资产数量在数百以内</li>
+              <li>预算有限，需要快速见到效果</li>
+              <li>运维人力少，希望部署步骤尽量简单</li>
+              <li>暂无等保测评或分级保护硬性要求</li>
+            </ul>
+          </div>
+          <div class="pane">
+            <h4>集群/平台版更适合</h4>
+            <ul>
+              <li>多机房、跨地域，需要统一视图</li>
+              <li>日志或流量规模持续增长</li>
+              <li>已有多种安全设备，需要联动处置</li>
+              <li>有明确的合规留存与报表要求</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 FAQ -->
+      <section class="block" id="faq" aria-labelledby="fqTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="fqTitle">常见问题</h2>
+            <div class="sub">关于产品版本、部署与升级的高频疑问</div>
+          </div>
+        </div>
+
+        <details class="faq">
+          <summary>远程安全评估系统的漏洞库多久更新一次？</summary>
+          <div class="ans">漏洞库按周更新，遇到影响面较大的高危漏洞会临时加更。更新包与软件版本是分开的，部署后需要在管理界面配置更新源或手动导入离线包。建议至少每周核对一次更新状态，长期不更新的扫描结果参考价值会明显下降。</div>
+        </details>
+
+        <details class="faq">
+          <summary>入侵检测系统和 Web 应用防火墙可以只选一个吗？</summary>
+          <div class="ans">可以，但覆盖范围不同。入侵检测面向网络层与协议层的异常行为，Web 应用防火墙专注 HTTP 层的应用攻击。只部署其中一类，另一层的攻击就缺少检测手段。预算有限时，先看业务暴露面：对外提供 Web 服务的系统多，优先 WAF；内网东西向流量复杂，优先入侵检测。</div>
+        </details>
+
+        <details class="faq">
+          <summary>第一次接触企业安全软件，从哪类产品开始比较合适？</summary>
+          <div class="ans">多数组织从漏洞扫描入手，因为它部署简单、结果直观，能快速建立资产与风险的基线认知。完成一轮扫描并整改之后，再根据暴露出来的问题决定下一步是补检测能力还是补审计能力，比一次性铺开多类产品更容易落地。</div>
+        </details>
+
+        <details class="faq">
+          <summary>日志审计系统的存储容量该怎么估算？</summary>
+          <div class="ans">按「日志源数量 × 单源日均日志量 × 留存天数」估算，再预留 30% 余量。实际操作中，网络设备与安全设备的日志量往往被低估，建议先接入一周做实测，再确定存储配置。等保场景下通常要求留存六个月，这个天数直接决定容量需求。</div>
+        </details>
+
+        <details class="faq">
+          <summary>终端检测响应和传统杀毒软件有什么区别？</summary>
+          <div class="ans">传统杀毒以特征匹配为主，依赖已知病毒库；终端检测响应更关注行为，记录进程、文件、网络的完整行为链，支持事后回溯与远程处置。两者不是替代关系，很多组织会同时在终端上保留基础防护能力，再叠加行为检测与响应功能。</div>
+        </details>
+
+        <details class="faq">
+          <summary>产品升级前需要做哪些准备？</summary>
+          <div class="ans">先阅读目标版本的升级说明，确认是否涉及配置结构变更；备份当前配置与数据库；在测试环境验证一遍升级流程，尤其是与第三方平台对接的部分。大版本升级建议安排在业务低峰期，并预留回滚方案。规则库更新则相对轻量，按常规节奏执行即可。</div>
+        </details>
+      </section>
+
+      <!-- 8 用户评论 -->
+      <section class="block" id="comments" aria-labelledby="cmTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="cmTitle">用户使用反馈</h2>
+            <div class="sub">来自运维与安全岗位的实际使用感受</div>
+          </div>
+          <span class="tag gray">14 条</span>
+        </div>
+        <div class="comments">
+          <div class="cmt"><div class="who"><span class="av">陈</span><b>陈屿舟</b><span>11-25</span></div><p>RSAS 6.0 的容器镜像扫描模板挺实用，之前镜像漏洞得靠另一套工具补，现在一个界面能看完。</p></div>
+          <div class="cmt"><div class="who"><span class="av">林</span><b>林知远</b><span>11-24</span></div><p>日志审计 SP2 打完之后检索确实快了，之前查一周的日志要等半分钟，现在几秒出结果。</p></div>
+          <div class="cmt"><div class="who"><span class="av">赵</span><b>赵一鸣</b><span>11-24</span></div><p>WAF 的 API 资产发现有点惊喜，扫出来十几个我们内部都没登记过的接口，后来挨个确认了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">周</span><b>周婉宁</b><span>11-23</span></div><p>基线核查工具免安装这点很方便，直接拷到服务器上跑，导出清单交给开发改，流程比以前顺。</p></div>
+          <div class="cmt"><div class="who"><span class="av">吴</span><b>吴承宇</b><span>11-23</span></div><p>NIPS 的虚拟补丁在业务系统来不及打补丁的时候救过急，不过规则要调，默认策略误报偏多。</p></div>
+          <div class="cmt"><div class="who"><span class="av">郑</span><b>郑柏川</b><span>11-22</span></div><p>EDR 客户端在国产系统上的兼容性比上一版好，装了三十多台没出问题，之前有两台会蓝屏。</p></div>
+          <div class="cmt"><div class="who"><span class="av">孙</span><b>孙可欣</b><span>11-22</span></div><p>数据库审计的报表模板基本能直接用于等保材料，省了手工整理的功夫，字段还能自己加。</p></div>
+          <div class="cmt"><div class="who"><span class="av">何</span><b>何嘉树</b><span>11-21</span></div><p>态势感知平台我们数据源不够，用起来视图比较空，建议先把检测设备补齐再上平台。</p></div>
+          <div class="cmt"><div class="who"><span class="av">马</span><b>马书言</b><span>11-21</span></div><p>云安全资源池按需开通的模式适合我们这种业务波动大的，双十一期间临时加了两台 WAF 实例。</p></div>
+          <div class="cmt"><div class="who"><span class="av">高</span><b>高子谦</b><span>11-20</span></div><p>部署手册写得比较细，安装步骤和常见报错都有，第一次装没找厂商支持也搞定了。</p></div>
+          <div class="cmt"><div class="who"><span class="av">罗</span><b>罗清越</b><span>11-20</span></div><p>漏洞扫描的误报还是有一些，尤其是 Web 类的，需要人工复核，不能直接拿去催开发改。</p></div>
+          <div class="cmt"><div class="who"><span class="av">谢</span><b>谢云帆</b><span>11-19</span></div><p>规则库更新频率挺高，但内部流程要走审批，有时候会拖几天，建议做个自动同步的机制。</p></div>
+          <div class="cmt"><div class="who"><span class="av">唐</span><b>唐乐言</b><span>11-18</span></div><p>ISOP 的工单联动我们接入了内部系统，处置闭环比之前用邮件通知快很多，这块值得推广。</p></div>
+          <div class="cmt"><div class="who"><span class="av">冯</span><b>冯清和</b><span>11-17</span></div><p>整体产品线比较全，但不同产品的管理界面风格不太统一，同时用好几个的时候要适应一阵。</p></div>
+        </div>
+      </section>
+
+      <!-- 9 相关资讯 -->
+      <section class="block" id="news" aria-labelledby="nwTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="nwTitle">产品与规则动态</h2>
+            <div class="sub">近一个月的版本发布与规则调整</div>
+          </div>
+        </div>
+        <div class="news-list">
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lvmeng-news-rsas/600/400" width="600" height="400" loading="lazy" alt="远程安全评估系统新版本发布说明配图">
+            <div>
+              <h4>远程安全评估系统 V6.0 正式发布，新增容器镜像检测</h4>
+              <div class="dt">2026-11-25</div>
+              <p>本次大版本重点补齐云原生资产发现能力，扫描策略可按业务分组下发，报告模板增加镜像层漏洞的定位信息。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lvmeng-news-las/600/400" width="600" height="400" loading="lazy" alt="日志审计系统检索性能优化说明配图">
+            <div>
+              <h4>日志审计系统 SP2 补丁：亿级日志检索响应进入秒级</h4>
+              <div class="dt">2026-11-25</div>
+              <p>补丁调整了索引结构，在实测数据集上带时间范围的组合查询平均响应时间下降约六成，同时修复了部分场景下的检索超时。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lvmeng-news-waf/600/400" width="600" height="400" loading="lazy" alt="Web 应用防火墙规则库更新配图">
+            <div>
+              <h4>WAF 规则库 11 月第 4 周更新，新增 37 条 API 攻击特征</h4>
+              <div class="dt">2026-11-24</div>
+              <p>此次更新侧重接口越权与参数污染类攻击，建议已启用 API 防护策略的用户尽快同步规则并复核例外清单。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lvmeng-news-bcs/600/400" width="600" height="400" loading="lazy" alt="基线配置核查工具国产系统模板配图">
+            <div>
+              <h4>基线核查工具新增国产操作系统模板，支持清单导出</h4>
+              <div class="dt">2026-11-24</div>
+              <p>新增的模板覆盖账号策略、服务端口、日志审计三类检查项，导出的清单可直接作为整改任务的输入。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lvmeng-news-nips/600/400" width="600" height="400" loading="lazy" alt="入侵检测系统虚拟补丁库更新配图">
+            <div>
+              <h4>入侵检测与防御系统虚拟补丁库覆盖本月公开高危漏洞</h4>
+              <div class="dt">2026-11-23</div>
+              <p>补丁库新增对多个中间件远程代码执行漏洞的拦截规则，启用前建议在旁路模式下观察误报情况。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://picsum.photos/seed/lvmeng-news-edr/600/400" width="600" height="400" loading="lazy" alt="终端检测响应系统兼容性更新配图">
+            <div>
+              <h4>终端检测响应系统客户端扩展国产桌面系统支持</h4>
+              <div class="dt">2026-11-21</div>
+              <p>新增两款国产桌面系统的客户端安装包，控制台策略配置项保持不变，已在测试环境完成兼容性验证。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related" aria-labelledby="rlTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="rlTitle">延伸方向与关联条目</h2>
+            <div class="sub">按具体内容方向索引，便于继续查找</div>
+          </div>
+        </div>
+        <div class="tag-index">
+          <a href="/#featured">容器镜像漏洞扫描配置</a>
+          <a href="/#featured">等保二级日志留存方案</a>
+          <a href="/#featured">API 接口资产梳理</a>
+          <a href="/#featured">国产操作系统终端适配</a>
+          <a href="/#featured">数据库语句级审计</a>
+          <a href="/#featured">虚拟补丁适用场景</a>
+          <a href="/#featured">多机房日志汇聚</a>
+          <a href="/#featured">安全设备告警降噪</a>
+        </div>
+      </section>
+
+      <!-- 11 补充板块：榜单 -->
+      <section class="block" id="rank" aria-labelledby="rkTitle">
+        <div class="block-head">
+          <div>
+            <h2 id="rkTitle">本周条目关注榜</h2>
+            <div class="sub">按 11 月 18 日至 11 月 25 日的查阅量统计</div>
+          </div>
+          <span class="tag">周榜</span>
+        </div>
+        <ol class="rank">
+          <li><div class="rk-main"><b>远程安全评估系统 RSAS V6.0</b><span>新版本发布，容器扫描能力受关注</span></div><span class="rk-val">查阅 4,120</span></li>
+          <li><div class="rk-main"><b>日志审计系统 LAS V5.6 SP2</b><span>检索性能优化，合规场景使用集中</span></div><span class="rk-val">查阅 3,860</span></li>
+          <li><div class="rk-main"><b>Web 应用防火墙 WAF V7.1</b><span>API 资产发现功能带动查阅</span></div><span class="rk-val">查阅 3,240</span></li>
+          <li><div class="rk-main"><b>基线配置核查工具 BCS V2.2</b><span>国产系统模板上线，自查需求多</span></div><span class="rk-val">查阅 2,910</span></li>
+          <li><div class="rk-main"><b>终端检测响应系统 EDR V3.8</b><span>客户端兼容性更新，多系统环境关注</span></div><span class="rk-val">查阅 2,470</span></li>
+          <li><div class="rk-main"><b>入侵检测与防御系统 NIPS V5.2</b><span>虚拟补丁库更新带动查阅</span></div><span class="rk-val">查阅 2,180</span></li>
+          <li><div class="rk-main"><b>数据库审计系统 DAS V4.9</b><span>报表模板调整，等保材料准备场景</span></div><span class="rk-val">查阅 1,960</span></li>
+          <li><div class="rk-main"><b>安全态势感知平台 ISOP V2.4</b><span>评分模型说明文档发布</span></div><span class="rk-val">查阅 1,540</span></li>
+        </ol>
+      </section>
+
+    </div>
+
+    <!-- 右辅助栏 -->
+    <aside class="side-col" aria-label="辅助信息">
+      <div class="side-card">
+        <h3>今日新增条目</h3>
+        <ul class="mini">
+          <li><a href="/#featured">RSAS V6.0 正式版安装包</a><small>今天 09:30 · 含部署手册</small></li>
+          <li><a href="/#featured">LAS V5.6 SP2 性能补丁</a><small>今天 08:10 · 修复检索超时</small></li>
+          <li><a href="/#featured">WAF 规则库 11 月第 4 周</a><small>昨天 21:10 · 37 条新特征</small></li>
+          <li><a href="/#featured">BCS V2.2 国产系统模板</a><small>昨天 16:40 · 可导出清单</small></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>条目数据速览</h3>
+        <div class="kv"><span>在架产品条目</span><b>86</b></div>
+        <div class="kv"><span>本周新增版本</span><b>14</b></div>
+        <div class="kv"><span>配套文档数量</span><b>52</b></div>
+        <div class="kv"><span>最近核对日期</span><b>2026-11-25</b></div>
+        <div class="hint">版本号与文档以产品线实际发布为准，条目页标注核对时间，便于判断信息新鲜度。</div>
+      </div>
+
+      <div class="side-card">
+        <h3>高频查阅方向</h3>
+        <ul class="mini">
+          <li><a href="/#deep">日志审计选型三个硬指标</a><small>检索性能与留存能力</small></li>
+          <li><a href="/#deep">入侵检测与 WAF 的边界</a><small>网络层与应用层分工</small></li>
+          <li><a href="/#guide">单机版与集群版怎么选</a><small>按规模与合规要求判断</small></li>
+          <li><a href="/#faq">升级前需要做哪些准备</a><small>备份、测试与回滚</small></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>文档区</h3>
+        <ul class="mini">
+          <li><a href="/#latest">部署手册与安装指引</a><small>含常见报错处理</small></li>
+          <li><a href="/#latest">升级说明与补丁记录</a><small>按产品线归档</small></li>
+          <li><a href="/#deep">产品能力对照说明</a><small>同类产品差异梳理</small></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="f-brand">
+          <svg class="mark" viewBox="0 0 40 40" role="img" aria-label="绿盟软件下载中心标志">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="10" fill="#0e9a76"/>
+            <path d="M20 7.5l9.5 5.4v9.4c0 5.4-4 9.2-9.5 11.2-5.5-2-9.5-5.8-9.5-11.2v-9.4L20 7.5z" fill="none" stroke="#e8fff7" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M15.6 19.6l3.4 3.5 6.2-7" fill="none" stroke="#e8fff7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <b>绿盟软件下载中心官网入口</b>
+        </div>
+        <p class="f-desc">面向企业运维与安全从业者的产品与工具索引，按防护环节整理版本信息、部署形态与配套文档，帮助选型与升级前快速核对关键参数。</p>
+      </div>
+      <div>
+        <h4>产品分类</h4>
+        <ul>
+          <li><a href="/#category">漏洞扫描</a></li>
+          <li><a href="/#category">入侵检测</a></li>
+          <li><a href="/#category">日志审计</a></li>
+          <li><a href="/#category">终端防护</a></li>
+          <li><a href="/#category">Web 防护</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="/#featured">精选产品条目</a></li>
+          <li><a href="/#latest">版本更新动态</a></li>
+          <li><a href="/#deep">深度解析</a></li>
+          <li><a href="/#guide">选型指南</a></li>
+          <li><a href="/#rank">关注榜</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助与说明</h4>
+        <ul>
+          <li><a href="/#faq">常见问题</a></li>
+          <li><a href="/#comments">用户反馈</a></li>
+          <li><a href="/#news">产品动态</a></li>
+          <li><a href="/#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>本页产品名称、版本号与文档信息按条目核对日期整理，具体以产品线实际发布为准。页面不提供直接下载，版本获取请通过对应产品的正式发布渠道。</p>
+      <p>资料核对日期：2026-11-25</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('mainNav');
+  if(toggle && nav){
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 1024){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  var input = document.getElementById('siteSearch');
+  var noRes = document.getElementById('searchNoResult');
+  if(input){
+    var featured = document.getElementById('featured');
+    var cards = featured ? Array.prototype.slice.call(featured.querySelectorAll('.card')) : [];
+    var keyword = input.value.trim().toLowerCase();
+    input.addEventListener('input', function(){
+      var q = input.value.trim().toLowerCase();
+      var hit = 0;
+      cards.forEach(function(card){
+        var text = card.textContent.toLowerCase();
+        var match = !q || text.indexOf(q) !== -1;
+        card.style.display = match ? '' : 'none';
+        if(match) hit++;
+      });
+      if(noRes){
+        if(q && hit === 0){ noRes.classList.add('show'); }
+        else { noRes.classList.remove('show'); }
+      }
+    });
+  }
+})();
+</script>
+</body>
+            </html>
